@@ -1,0 +1,17 @@
+{
+ "name": "wsl_advcam",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above the most-frequent-class reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.0735,
+ "chance": 0.0182,
+ "first10_loss": 0.31863,
+ "last10_loss": 0.12195,
+ "gpu_h": 0.015,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 17:17",
+ "notes": "AdvCAM (Lee et al. 2021): anti-adversarial climbing at pseudo-mask time - 8 steps (step 0.08) maximising the present classes' logits with an L1 penalty (weight 7) on CAM changes inside regions already above 0.5; CAMs accumulated over the steps; pseudo masks: 0.851 of pixels labelled, mIoU on them 0.063; 5027 train / 2981 val frames, 1500 steps (first stage); seed 777"
+}
